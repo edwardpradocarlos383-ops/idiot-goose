@@ -1,0 +1,10 @@
+{
+  "quack":   { "sounds": [ { "name": "minecraft:entity.chicken.hurt", "type": "event", "pitch": 0.6 } ] },
+  "comer":   { "sounds": [ { "name": "minecraft:entity.generic.eat", "type": "event" } ] },
+  "creeper": { "sounds": [ { "name": "minecraft:entity.creeper.primed", "type": "event" } ] },
+  "quebrou": { "sounds": [ { "name": "minecraft:entity.item.break", "type": "event" } ] },
+  "tnt":     { "sounds": [ { "name": "minecraft:entity.tnt.primed", "type": "event" } ] },
+  "cave":    { "sounds": [ { "name": "minecraft:ambient.cave", "type": "event" } ] },
+  "zumbi":   { "sounds": [ { "name": "minecraft:entity.zombie.ambient", "type": "event" } ] },
+  "porta":   { "sounds": [ { "name": "minecraft:block.wooden_door.open", "type": "event" } ] }
+}

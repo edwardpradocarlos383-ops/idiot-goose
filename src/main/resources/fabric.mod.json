@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "ganso",
+  "version": "1.6.0",
+  "name": "Annoying Goose",
+  "description": "An immortal goose whose only purpose in life is to annoy you. Use /goose summon (or /ganso invocar). Quack quack.",
+  "icon": "assets/ganso/icon.png",
+  "environment": "*",
+  "license": "MIT",
+  "entrypoints": {
+    "main": ["com.ganso.GansoMod"],
+    "client": ["com.ganso.client.GansoClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
